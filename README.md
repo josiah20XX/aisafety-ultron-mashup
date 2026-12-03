@@ -1,6 +1,10 @@
 # "Ultron" AI Ultra Mashup - New ideas via massive recombination of knowledge repositories
 
-![Summary Poster](Thumbnails/Thumb1.jpg)
+![Summary Poster 1](Thumbnails/Thumb1.jpg)
+
+![Summary Poster 2](Thumbnails/Thumb2.jpg)
+
+![Summary Poster 3](Thumbnails/Thumb3.jpg)
 
 By Josiah Rhys Jacobson prompting Claude Haiku eg. "Scan all repos. Assuming these are vibrant ideas, generate 10 new ideas inspired by those (recombinatorial, or inject new but must link to combinations etc)". 
 
