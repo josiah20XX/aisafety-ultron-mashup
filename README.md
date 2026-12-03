@@ -1,10 +1,12 @@
-# "Ultron AI Ultra Mashup" - New ideas via massive recombination of knowledge repositories
+# "Ultron" AI Ultra Mashup - New ideas via massive recombination of knowledge repositories
 
 ![Summary Poster](Thumbnails/Thumb1.jpg)
 
 By Josiah Rhys Jacobson prompting Claude Haiku eg. "Scan all repos. Assuming these are vibrant ideas, generate 10 new ideas inspired by those (recombinatorial, or inject new but must link to combinations etc)". 
 
 Part of a mission to explore and understand the power, potential and and danger of AI. Ultimately contributing to the promotion and advancement of AI safety.
+
+<small>"Ultron" ©Marvel/Disney. All rights reserved by original owners, character used for educational and illustrative purposes only.</small>
 
 # OG Result
 
