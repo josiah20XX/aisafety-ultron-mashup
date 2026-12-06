@@ -34,15 +34,12 @@ f(concept) {
 
 ### Significance For General Public
 
-#### In IT Language…
+* **In IT Language:**
 Think of conceptual programming as the next level of abstraction above object-oriented and functional programming, where the native data types aren't integers, strings, or JSON objects—they are entire mental models, architectures, and knowledge domains. In this paradigm, an LLM acts as your runtime compiler, vector embeddings serve as your memory heap, and MCP servers act as your I/O ports. Instead of manually writing boilerplate glue code to connect two systems, you pass Domain_A and Domain_B into a transform() function, and the AI resolves the structural dependencies to compile a working cross-domain solution.
-
-#### In Everyday Language…
+* **In Everyday Language:**
 Conceptual programming is like using a smart blender for big ideas instead of crunching numbers. Normally, computer code gives a machine tiny, step-by-step instructions like "add two plus two" or "turn this pixel blue." With conceptual programming, you can hand an AI two completely different concepts—like "how ants find food" and "how delivery trucks navigate city traffic"—and ask it to fuse them together. The AI figures out the hidden recipe that makes the ant colony work and automatically rewrites it into a brand-new, working plan for the delivery drivers.
-
-#### The Takeaway…
+* **The Takeaway:**
 Between 2025 and 2045, younger generations will use computers less like typists writing strict code and more like idea DJs remixing big concepts. Instead of memorising programming syntax, they will ask AI to fuse two real-world ideas—like mixing video game resource systems with neighbourhood solar sharing—and let the machine build the app automatically. Early proof is already here: "vibe coding" tools (like Replit Agent and Cursor) let beginners create apps in plain English, while nature-inspired AI already solves logistics problems by copying how slime moulds map efficient networks. Over the next two decades, the most valuable tech skill won't be writing code—it will be spotting smart analogies across different worlds.
-
 
 # OG Result
 
@@ -122,7 +119,7 @@ Combine: *Digital Nomad Time* + *Leonardo AI Flow* + *Friston Fog* + *Color Gamu
 
 Each idea **links multidimensional sensing** (time, perception, cognition, media authenticity, culture) with **adaptive AI curation**, positioning you at the intersection of neuroscience, distributed work, and synthetic media trustworthiness.
 
-# More Ideas
+# More Results
 
 ## Your Repository Themes:
 1. **Color & Visual** - color-gamut-test, tesla-macosicons
